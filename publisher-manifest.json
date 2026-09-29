@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "67baa2ede61c405fb0a254f0",
+  "owner": "pmgqqfht",
+  "repo": "page-d3869f0dd3bf3cb79f8f6376",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d3869f0dd3bf3cb79f8f6376",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "0d24a2b56f02e9b8cb67c91922600d91f913b0aa398c1750627da90b3a813cf9",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云整理机场订阅与VPN网络加速说明，对照套餐差异、使用场景、操作步骤与客户端下载入口，并解答常见接入问题。",
+          "AI_DESCRIPTION": "大哥云整理机场订阅与VPN网络加速说明，对照套餐差异、使用场景、操作步骤与客户端下载入口，并解答常见接入问题。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:#FFF8F4;color:#2A1F1A;line-height:1.7;font-size:16px}a{color:#C44536;text-decoration:none}a:hover{text-decoration:underline}header{background:#FFFDFB;border-bottom:1px solid #F0D4CB;position:sticky;top:0}header .bar{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.brand-mark{font-weight:700;color:#C44536;letter-spacing:.04em}nav{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px}nav a{color:#5A433A}main{max-width:980px;margin:0 auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 10px}h2{font-size:22px;margin:28px 0 12px;color:#1F1613}h3{font-size:17px;margin:16px 0 8px}.lede{font-size:17px;color:#4A372F;margin:0 0 16px}.panel{background:#fff;border:1px solid #F0D4CB;border-radius:12px;padding:16px 16px 8px;margin:14px 0}.note{background:#FFF1EC;border:1px solid #F3C7BC;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.chip{background:#FFF1EC;color:#8A3A2E;border:1px solid #F0C8BE;border-radius:999px;padding:4px 10px;font-size:13px}.scene-grid{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.scene{flex:1 1 220px;background:#fff;border:1px solid #F0D4CB;border-radius:10px;padding:12px 14px;min-width:0}.scene h3{margin-top:0}.steps{margin:0;padding:0;list-style:none;counter-reset:step}.steps li{background:#fff;border:1px solid #F0D4CB;border-radius:10px;padding:12px 14px 12px 48px;margin:8px 0;position:relative;min-width:0}.steps li:before{counter-increment:step;content:counter(step);position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;background:#E25B45;color:#fff;font-size:13px;line-height:26px;text-align:center;font-weight:700}.plans-wrap{margin:8px 0 18px;padding:8px;background:#FFFDFB;border:2px solid #E25B45;border-radius:14px}.plans-wrap>h2{margin-top:8px;padding:0 8px}.compare-points{display:flex;flex-wrap:wrap;gap:8px;padding:0 8px 10px}.compare-points p{flex:1 1 200px;margin:0;background:#FFF1EC;border-radius:8px;padding:10px;font-size:14px;min-width:0}.clients-wrap{margin:16px 0}.faq details{background:#fff;border:1px solid #F0D4CB;border-radius:10px;padding:10px 14px;margin:8px 0}.faq summary{cursor:pointer;font-weight:600;color:#2A1F1A}.faq details p{margin:8px 0 4px;color:#4A372F}footer{border-top:1px solid #F0D4CB;background:#FFFDFB;padding:20px 16px;font-size:14px;color:#6B5348}footer .inner{max-width:980px;margin:0 auto}</style><header><div class=\"bar\"><span class=\"brand-mark\">大哥云</span><nav><a href=\"#intro\">简介</a><a href=\"#plans\">套餐对比</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#clients\">客户端</a><a href=\"#faq\">常见问题</a></nav></div></header><main><h1>大哥云</h1><p class=\"lede\" id=\"intro\">大哥云面向需要稳定访问与分流加速的用户，把机场订阅、VPN 梯子与客户端下载说明收在同一页。本站用暖色卡片把信息压实，方便你先看清套餐差异，再决定如何接入。</p><div class=\"chip-row\"><span class=\"chip\">机场订阅</span><span class=\"chip\">VPN 加速</span><span class=\"chip\">客户端导入</span><span class=\"chip\">套餐对照</span></div><section class=\"panel\"><h2>品牌简介</h2><p>大哥云是网络加速与机场订阅服务品牌。页面只说明公开可见的使用方式：按流量与设备规模选择档位、在客户端中导入订阅、按场景连接。没有额外节点清单或评测数据时，不以猜测填充参数，避免把营销话术写成事实。</p><p>如果你在寻找「大哥云官网」相关入口，建议把本页当作目录：上方导航可跳到套餐、场景、步骤、客户端与问答。价格与功能列表以套餐模块为准，正文不再复述金额，以免和注入内容不一致。</p></section><section id=\"plans\" class=\"plans-wrap\"><h2>套餐对比</h2><p>对比时抓住三件事：月度流量上限、同时在线设备数、线路与支持层级。基础档适合轻量浏览与少量流媒体；中间档覆盖更多设备与游戏向专线需求；团队档面向多成员与定制路由。下列卡片由系统写入当前报价，请以卡片内文字为准。</p><div class=\"compare-points\"><p>流量：按月额度规划，高峰期预留余量。</p><p>设备：按实际同时在线台数选档，避免频繁挤占。</p><p>线路：流媒体解锁、游戏加速与专属带宽按档位递增。</p><p>支持：工单优先级与客户经理仅出现在更高档。</p></div>{{PLANS_HTML}}</section><section id=\"scenes\"><h2>使用场景</h2><div class=\"scene-grid\"><article class=\"scene\"><h3>跨境办公与资料检索</h3><p>需要访问海外文档、协作平台或开发者资源时，用订阅把流量集中在工作设备，减少反复切换系统代理。</p></article><article class=\"scene\"><h3>流媒体与内容站点</h3><p>观看或检索受地区限制的内容前，先确认所选档位是否包含对应解锁能力，再在客户端里挑选合适策略。</p></article><article class=\"scene\"><h3>游戏与实时通话</h3><p>对延迟敏感的用途，优先考虑带专线优化的档位，并保持同时在线设备不超过套餐上限。</p></article><article class=\"scene\"><h3>家庭或多成员共享</h3><p>多台手机、电脑同时挂机时，用设备数量做硬约束；团队向需求再看定制路由与专属支持是否必要。</p></article></div></section><section id=\"guide\"><h2>操作说明</h2><p>下列步骤覆盖从选型到连上的常规路径。客户端安装包与配置入口以本页客户端模块给出的真实链接为准，请勿使用来路不明的安装文件。</p><ol class=\"steps\"><li><h3>对照需求选定档位</h3><p>估算每月流量、同时在线台数，以及是否需要流媒体或游戏向线路。打开上方套餐对比，读功能列表后再下单。</p></li><li><h3>获取机场订阅</h3><p>完成开通后，在用户中心复制订阅链接或导入码。这是后续所有客户端的共同凭证，注意不要公开分享。</p></li><li><h3>安装对应客户端</h3><p>按系统选择 Windows、macOS、iOS、Android 或常见开源核心。跳转到下方客户端区域完成下载与安装。</p></li><li><h3>导入订阅并选择节点</h3><p>在客户端中粘贴订阅地址，更新节点列表。按延迟或用途分组，工作、娱乐分开配置更清晰。</p></li><li><h3>验证连接与分流规则</h3><p>连接后检查浏览器与应用是否走代理。仅让需要加速的流量出站，可降低额度消耗并保持本地访问顺畅。</p></li></ol><div class=\"note\">说明：本页不提供自行编造的下载地址或节点名称。若模块暂未展示某平台，以客户端区实际条目为准。</div></section><section id=\"clients\" class=\"clients-wrap\"><h2>客户端下载</h2><p>机场订阅需要搭配客户端才能使用。请从下列入口获取与当前套餐匹配的软件，导入后即可作为 VPN 梯子或规则分流工具。官网下载以本模块链接为准。</p>{{CLIENTS_HTML}}</section><section id=\"faq\" class=\"faq\"><h2>常见问题</h2><details><summary>大哥云是机场还是 VPN？</summary><p>两者在使用上常叠在一起：大哥云提供机场订阅，你在客户端里导入后，即可按规则加速访问，起到 VPN 梯子的效果。选择时看订阅能力与客户端是否覆盖你的系统，而不是只看名称。</p></details><details><summary>如何判断该买哪一档？</summary><p>先数同时要挂机的设备，再估计视频、更新或游戏是否会把流量打满。轻量浏览通常从入门档试起；需要更多设备、流媒体或游戏向线路时再上移。具体额度与权益只以套餐卡片为准。</p></details><details><summary>客户端导入失败怎么办？</summary><p>核对订阅链接是否完整、是否含多余空格，并确认客户端版本支持该订阅格式。仍失败时，换官方渠道安装包、更新节点列表，或按工单说明提交截图，避免使用第三方破解客户端。</p></details><details><summary>可以在多台设备同时在线吗？</summary><p>可以，但受套餐约定的同时在线数量限制。超出后可能被踢下线或无法新增连接。家庭共享请按峰值台数选型，不要把同一订阅无限制扩散。</p></details><details><summary>流量用尽后还能访问吗？</summary><p>月度额度用完后，通常需要等待重置、升级档位或按服务方规则处理。建议在客户端里查看已用流量，并把大文件更新放到非高峰或非代理通道。</p></details><details><summary>本页信息与套餐卡片不一致时以谁为准？</summary><p>价格、年付说明和功能条目以注入的套餐模块为准。正文只解释如何对比，不改写数值，也不补充未提供的节点规模、测速或评价。</p></details></section></main><footer><div class=\"inner\">大哥云 · 机场订阅与网络加速说明页 · <a href=\"#intro\">回到顶部</a></div></footer>",
+          "hash": "6d62422a9bc2af9b94878b49b2167addde764ddb2839171fe9184b5e6405a9c0",
+          "seo": {
+            "title": "大哥云官网 | 机场订阅、VPN梯子加速与客户端下载",
+            "keywords": "大哥云,大哥云机场,大哥云VPN,机场订阅,梯子,网络加速,加速器,客户端下载,官网",
+            "description": "大哥云整理机场订阅与VPN网络加速说明，对照套餐差异、使用场景、操作步骤与客户端下载入口，并解答常见接入问题。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nr38cmn4.cn",
+    "host": "m.nr38cmn4.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "nr38cmn4.cn",
+      "url": "https://nr38cmn4.cn/",
+      "label": "大机场(Big)",
+      "apex": "nr38cmn4.cn",
+      "kind": null,
+      "identity": "tkrqemkkn/page-7369bee2a9e470cb49e377aa"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "5e9778b7620b57d4f1bd653d7febe55fe01d6c0a299a0d46aa8a5cd04565b537",
+    "sitemap.xml": "eb2be1e07a09ef5dc8741b4e20cccfcaf729e950cc0d57a5f0ff1d5e6115ea4e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ffe93cb0906d5e17853cb37994d153761e44ec571372089164afc79280832b72",
+    "robots.txt": "c1928846ca98387eaf159624544ed6a85f5ce31ce68a9f423c21ddf304db18e9",
+    "5d707c586e5da188fdddc2423ecbeb76.txt": "e2c5c21fb38f02b330edebf117ec61ff26dfb897856b524b20078d2ddb7fe979"
+  },
+  "revision": "1a19231dd241557f701954d361af8c4236e1aebe5dd172ab267e9bd9194898b2"
+}
